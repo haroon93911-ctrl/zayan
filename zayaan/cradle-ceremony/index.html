@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cradle Ceremony - Mohammed Zayan</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background overlay design -->
+    <div class="background-decor"></div>
+    
+    <!-- Floating particles -->
+    <div class="floating-petals">
+        <div class="petal p1">🌸</div>
+        <div class="petal p2">✨</div>
+        <div class="petal p3">🌸</div>
+        <div class="petal p4">✨</div>
+        <div class="petal p5">🌸</div>
+    </div>
+
+    <!-- Floating Audio Toggle -->
+    <button id="music-btn" class="music-toggle fade-in" aria-label="Toggle Music">
+        <svg id="music-icon-play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        <svg id="music-icon-pause" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="hidden"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+    </button>
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/audio/2022/10/02/audio_14164b8d78.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="invitation-card fade-in" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2">
+        
+        <!-- Header Section -->
+        <div class="header-section">
+            <div class="host-photo-wrapper fade-in">
+                <img src="./baby.jpeg" alt="Host" class="host-photo">
+            </div>
+
+            <img src="assets/floral_border.png" alt="Floral Decoration" class="floral-header-img fade-in">
+            <h2 class="subtitle fade-in">You are invited to the</h2>
+            <h1 class="title fade-in"><span class="sparkle">✨</span> Cradle Ceremony <span class="sparkle">✨</span></h1>
+            <p class="subtitle-name fade-in">of</p>
+            <h1 class="baby-name fade-in">Mohammed Zayan</h1>
+        </div>
+
+        <!-- Event Details Section -->
+        <div class="details-section fade-in delay-1">
+            <div class="host-line">
+                Host: <strong>Md. Riyasuddin (Manju)</strong>
+            </div>
+            <div class="relation-line">
+                Grandson of Md. Riyasuddin<br>
+                Son of Md. Moin Pasha
+            </div>
+            <div class="decorative-line">🌸 🌺 🌸</div>
+        </div>
+
+        <!-- Date & Time Section -->
+        <div class="datetime-section fade-in delay-2">
+            <div class="date-box">
+                <span class="day-name">Sunday</span>
+                <span class="date-number">29</span>
+                <span class="month-year">March 2026</span>
+            </div>
+            <div class="time-box">
+                <span class="time-label">Time</span>
+                <span class="time-value">10:00 AM</span>
+            </div>
+        </div>
+
+        <!-- Countdown Timer -->
+        <div class="countdown-section fade-in delay-2">
+            <h3>Event starts in</h3>
+            <div id="countdown" class="timer-grid">
+                <div class="time-part"><span id="days">00</span><small>Days</small></div>
+                <div class="time-part"><span id="hours">00</span><small>Hours</small></div>
+                <div class="time-part"><span id="minutes">00</span><small>Mins</small></div>
+                <div class="time-part"><span id="seconds">00</span><small>Secs</small></div>
+            </div>
+        </div>
+
+        <!-- Venue Section -->
+        <div class="venue-section fade-in delay-3">
+            <h3>Venue Details</h3>
+            <p class="venue-name">Sai Gardens</p>
+            <p class="venue-address">
+                Beside old collector office<br>
+                Nagarkurnool - 509209
+            </p>
+            <div class="actions">
+                <a href="https://www.google.com/maps/search/?api=1&query=Sai+Gardens+Nagarkurnool" target="_blank" class="btn btn-primary">
+                    View Location 📍
+                </a>
+                <button id="add-calendar-btn" class="btn btn-secondary">
+                    Add to Calendar 📅
+                </button>
+            </div>
+        </div>
+
+        <!-- Footer Section -->
+        <div class="footer-section fade-in delay-4">
+            <p>We look forward to sharing our joy with you!</p>
+            <div class="contact-info">
+                <span>Contact:</span> <strong>9398837737</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- External Libraries for Advanced Effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
